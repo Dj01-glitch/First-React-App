@@ -1,0 +1,284 @@
+{
+    "product": [
+        
+        {
+    "id": "1",
+    "name": "HP Victus Gaming Laptop, AMD Ryzen 9-8945HS, 16GB RAM, 1TB SSD, RTX 4060, 15.6\" FHD, Win11",
+    "price": 129999,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71W2rcaibRL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Apple iPhone 15 Pro Max (256GB) - Natural Titanium",
+    "price": 159900,
+    "quantity": 1,
+    "catego":"all",
+    "category": "mobiles",
+    "imageUrl": "https://m.media-amazon.com/images/I/81CgtwSII3L._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Samsung Galaxy S24 Ultra 5G (12GB, 256GB) - Titanium Gray",
+    "price": 139999,
+    "quantity": 1,
+    "catego":"all",
+    "category": "mobiles",
+    "imageUrl": "https://m.media-amazon.com/images/I/71CXhVhpM0L._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "4",
+    "name": "boAt Airdopes 170 TWS Earbuds with Beast Mode (Low Latency), Quad Mics, 40H Playtime",
+    "price": 1299,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/61q-2yzbBtL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Samsung Galaxy S24 Ultra 5G (Titanium Violet, 12GB, 256GB Storage)",
+    "price": 129999,
+    "quantity": 1,
+    "catego":"all",
+    "category": "mobiles",
+    "imageUrl": "https://m.media-amazon.com/images/I/81M4zm2+0FL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "6",
+    "name": "OnePlus Nord CE 4 5G (Dark Chrome, 8GB RAM, 128GB Storage)",
+    "price": 24999,
+    "quantity": 1,
+    "catego":"all",
+    "category": "mobiles",
+    "imageUrl": "https://m.media-amazon.com/images/I/61g1pqSjAhL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "7",
+    "name": "boAt Airdopes 161 Pro TWS with 50H Playtime, Quad Mics ENx Tech",
+    "price": 999,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/31CSOOLPVZL._AC_SR250,250_QL65_.jpg"
+  },
+  {
+    "id": "8",
+    "name": "Noise Pulse Go Buzz Bluetooth Calling Smart Watch, 1.69'' Display",
+    "price": 1299,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Iw0g8zYYL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "9",
+    "name": "Apple 2023 MacBook Air Laptop M2 chip, 15.3-inch Retina Display",
+    "price": 134900,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71RDgtHsREL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "10",
+    "name": "HP Victus Gaming Laptop Ryzen 7 7840HS, 16GB RAM, 512GB SSD",
+    "price": 89999,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71cadtXNcBL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "11",
+    "name": "Canon EOS R50 Mirrorless Camera with RF-S18-45mm Lens",
+    "price": 70999,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/61J1Go-JNZL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "12",
+    "name": "Zebronics Zeb-Rover Gaming Cabinet with RGB Lights, USB Ports",
+    "price": 3599,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71vjp8FqE1L._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "13",
+    "name": "Sony WH-CH520, Wireless On-Ear Bluetooth Headphones with Mic",
+    "price": 4299,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/41lArSiD5hL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "14",
+    "name": "Lenovo Tab M10 3rd Gen (10.1 inch) FHD Tablet | 4 GB, 64 GB",
+    "price": 13999,
+    "quantity": 1,
+    "category": "elecronics",
+    "catego":"all",
+    "imageUrl": "https://m.media-amazon.com/images/I/61c5J0CM3FL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "15",
+    "name": "Fire-Boltt Phoenix Ultra Luxury Stainless Steel Smartwatch",
+    "price": 1899,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71D7jU3tUUL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "16",
+    "name": "Apple Watch Series 9 [GPS 41mm] Smartwatch with Midnight Aluminum",
+    "price": 41900,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/61fo2Hvy5bL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "17",
+    "name": "Dell Inspiron 7430 2in1 Laptop Intel Core i5, 16GB RAM, 1TB SSD",
+    "price": 81990,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71-ZdgO7lML._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "18",
+    "name": "Samsung Galaxy Tab S6 Lite, 10.4 inch, S-Pen Included, Wi-Fi",
+    "price": 21999,
+    "quantity": 1,
+    "catego":"all",
+    "category": "mobiles",
+    "imageUrl": "https://m.media-amazon.com/images/I/51swscYaNaL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "19",
+    "name": "boAt Rockerz 551ANC Bluetooth Wireless Over Ear Headphones",
+    "price": 2499,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/61XvYOrqVeL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "20",
+    "name": "Noise ColorFit Icon 2 Smartwatch with Bluetooth Calling, 1.8'' TFT",
+    "price": 1499,
+    "quantity": 1,
+    "catego":"all",
+    "category": "elecronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71nzWfUAt+L._AC_UY327_FMwebp_QL65_.jpg"
+  },
+  {
+    "id": "21",
+    "name": "Apple iPhone 15 Pro Max (256GB) - Pink Colour",
+    "price": 149999,
+    "quantity": 1,
+    "catego":"all",
+    "category": "mobiles",
+    "imageUrl": "https://m.media-amazon.com/images/I/71v2jVh6nIL._AC_UY327_FMwebp_QL65_.jpg"
+  },
+      {
+      "id": "36",
+      "name": "Daawat Basmati Rice, 5kg",
+      "price": 599,
+      "quantity": 1,
+      "catego":"all",
+      "category": "groceries",
+      "imageUrl": "https://m.media-amazon.com/images/I/61luvSZNl6L._AC_UL480_FMwebp_QL65_.jpg"
+    },
+    {
+      "id": "37",
+      "name": "Fortune Sunlite Refined Sunflower Oil, 1L",
+      "price": 139,
+      "quantity": 1,
+      "catego":"all",
+      "category": "groceries",
+      "imageUrl": "https://m.media-amazon.com/images/I/71WBHionksL._AC_UL480_FMwebp_QL65_.jpg"
+    },
+    {
+      "id": "38",
+      "name": "Aashirvaad Atta with Multigrains, 5kg",
+      "price": 335,
+      "quantity": 1,
+      "catego":"all",
+      "category": "groceries",
+      "imageUrl": "https://m.media-amazon.com/images/I/71PWhguzXkL._AC_UL480_FMwebp_QL65_.jpg"
+    },
+    {
+      "id": "39",
+      "name": "Tata Tea Gold, 1kg",
+      "price": 495,
+      "quantity": 1,
+      "catego":"all",
+      "category": "groceries",
+      "imageUrl": "https://m.media-amazon.com/images/I/61pCi0XAemL._AC_UL480_FMwebp_QL65_.jpg"
+    },
+    {
+      "id": "40",
+      "name": "Tata Salt, Vacuum Evaporated Iodised, 1kg",
+      "price": 28,
+      "quantity": 1,
+      "catego":"all",
+      "category": "groceries",
+      "imageUrl": "https://m.media-amazon.com/images/I/51F3xaYIXnL._AC_UL480_FMwebp_QL65_.jpg"
+    },
+    {
+      "id": "201",
+      "name": "Elegant Pink Evening Gown",
+      "price": 2499,
+      "quantity": 10,
+      "catego":"all",
+      "category": "fashion",
+      "imageUrl": "https://m.media-amazon.com/images/I/41O2Hoq0vyL._AC_UL480_FMwebp_QL65_.jpg"
+    },
+    {
+      "id": "202",
+      "name": "Casual Pink Frock for Girls",
+      "price": 799,
+      "quantity": 20,
+      "catego":"all",
+      "category": "fashion",
+      "imageUrl": "https://m.media-amazon.com/images/I/61l5BKMhHwL._AC_UL480_FMwebp_QL65_.jpg"
+    },
+    {
+      "id": "203",
+      "name": "Trendy Women's Pink Kurti",
+      "price": 1299,
+      "quantity": 15,
+      "catego":"all",
+      "category": "fashion",
+      "imageUrl": "https://m.media-amazon.com/images/I/61SD3ZRY6wL._AC_UL480_FMwebp_QL65_.jpg"
+    },
+    {
+      "id": "204",
+      "name": "Stylish Baby Girl Pink Dress",
+      "price": 599,
+      "quantity": 25,
+      "catego":"all",
+      "category": "fashion",
+      "imageUrl": "https://m.media-amazon.com/images/I/618G9MXqQoL._AC_UL480_FMwebp_QL65_.jpg"
+    },
+    {
+      "id": "205",
+      "name": "Designer Pink Saree with Golden Border",
+      "price": 3499,
+      "quantity": 8,
+      "catego": "all",
+      "category": "fashion",
+      "imageUrl": "https://m.media-amazon.com/images/I/61zA1T6SfTL._AC_UL480_FMwebp_QL65_.jpg"
+    }
+    ]
+}

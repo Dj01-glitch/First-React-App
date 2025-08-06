@@ -1,0 +1,31 @@
+[
+  {
+    "title": "Connectivity Technology",
+    "options": ["Bluetooth"]
+  },
+  {
+    "title": "Case Material Type",
+    "options": ["Polycarbonate (PC)"]
+  },
+  {
+    "title": "Compatible Phone Models",
+    "options": ["Android Devices", "iOS Devices"]
+  },
+  {
+    "title": "Pay On Delivery",
+    "options": ["Eligible for Pay On Delivery"]
+  },
+  {
+    "title": "Sport Type",
+    "options": ["Multi-Sports", "Fitness", "Cycling", "Running"]
+  },
+  {
+    "title": "Wearable Computer Battery Average Life",
+    "options": ["167 to 203 h", "204 to 240 h"]
+  },
+  {
+    "title": "Category",
+    "options": ["mobiles", "laptops", "groceries", "audio", "camera"]
+  }
+
+]

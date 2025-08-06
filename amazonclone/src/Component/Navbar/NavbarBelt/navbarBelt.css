@@ -1,0 +1,231 @@
+.navbarBelt {
+  background-color: #131921;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  width: 100%;
+  color: white;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* ===== LEFT SECTION ===== */
+.leftNavBelt {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.leftNavBeltLogo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  padding: 5px;
+}
+
+.leftNavBeltLogo:hover {
+  border: 1px solid white;
+  border-radius: 3px;
+}
+
+.amazonLogoNavbar {
+  width: 90px;
+}
+
+.navbar_inLogo {
+  margin-left: 1px;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.navbarBeltLocation {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px;
+}
+
+.navbarBeltLocation:hover {
+  border: 1px solid white;
+  border-radius: 3px;
+}
+
+.navbarBeltLocationPlace {
+  display: flex;
+  flex-direction: column;
+}
+
+.navbarBeltLocationTop {
+  font-size: 12px;
+  color: #ccc;
+}
+
+.navbarBeltLocationBottom {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ===== CENTER SECTION (SEARCH BAR) ===== */
+.navbarBeltSearchBox {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.navbarBeltSearchDiv {
+  display: flex;
+  width: 100%;
+  max-width: 650px;
+  height: 40px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.navbarBeltSearchBoxAll {
+  display: flex;
+  align-items: center;
+  background-color: #cdcdcd;
+  padding: 0 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.navbarBeltInputSearchBox {
+  flex: 1;
+  padding: 0 10px;
+  border: none;
+  font-size: 15px;
+}
+
+.searchIconNavbarBelt {
+  background-color: #febd69;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 15px;
+  cursor: pointer;
+}
+
+.searchIconNavbarBelt:hover {
+  background-color: #f1ba73;
+}
+
+.searchIconNavbarBeltIcon {
+  font-size: 20px;
+  color: black;
+}
+
+/* ===== RIGHT SECTION ===== */
+.rightSideNavbarBelt {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+/* Language Selector */
+.indianFlagCode {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  gap: 5px;
+}
+
+.indianFlagCode:hover {
+  border: 1px solid white;
+  border-radius: 3px;
+}
+
+.indiaFlag {
+  width: 20px;
+  height: 20px;
+}
+
+.indiaCodeNavbarBelt {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Profile with Image */
+.profileWithImage {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px;
+}
+
+.profileWithImage:hover {
+  border: 1px solid white;
+  border-radius: 3px;
+}
+
+.navbarProfileSmall {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.navbarDefaultSmall {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #0077ff;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.helloSignInText {
+  display: flex;
+  flex-direction: column;
+}
+
+.helloSignInNavbaeBeltText {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.helloTopNavbarBelt {
+  font-size: 12px;
+  font-weight: 500;
+  color: #ccc;
+}
+
+/* Cart */
+.cartContainerNavbarBelt {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 5px;
+}
+
+.cartContainerNavbarBelt:hover {
+  border: 1px solid white;
+  border-radius: 3px;
+}
+
+.cartTitle {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.cartItemNumberNavbarBelt {
+  position: absolute;
+  top: 0;
+  right: 8px;
+  background-color: #febd69;
+  color: black;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 1px 5px;
+  border-radius: 50%;
+  border: 1px solid #131921;
+}
